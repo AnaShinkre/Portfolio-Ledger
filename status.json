@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T01:26:38.518505Z",
+  "generatedAt": "2026-12-24T01:05:35.182629Z",
   "signals": [
     {
       "ticker": "AMZN",
       "shares": 1,
-      "price": 272.83,
-      "unrealized": 42.83,
-      "afterTax": 36.41,
-      "holdingDays": 684,
+      "price": 273.24,
+      "unrealized": 43.24,
+      "afterTax": 36.75,
+      "holdingDays": 685,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -15,10 +15,10 @@
     {
       "ticker": "AR",
       "shares": 2,
-      "price": 33.73,
-      "unrealized": -61.18,
-      "afterTax": -61.18,
-      "holdingDays": 342,
+      "price": 34.06,
+      "unrealized": -60.52,
+      "afterTax": -60.52,
+      "holdingDays": 343,
       "isLT": false,
       "signal": "HOLD",
       "detail": "No gain currently."
@@ -26,10 +26,10 @@
     {
       "ticker": "AR",
       "shares": 2,
-      "price": 33.73,
-      "unrealized": -16.94,
-      "afterTax": -16.94,
-      "holdingDays": 1325,
+      "price": 34.06,
+      "unrealized": -16.28,
+      "afterTax": -16.28,
+      "holdingDays": 1326,
       "isLT": true,
       "signal": "HOLD",
       "detail": "No gain currently."
@@ -37,10 +37,10 @@
     {
       "ticker": "TSLA",
       "shares": 0.06747,
-      "price": 392.16,
-      "unrealized": 25.11,
-      "afterTax": 21.34,
-      "holdingDays": 565,
+      "price": 394.02,
+      "unrealized": 25.24,
+      "afterTax": 21.45,
+      "holdingDays": 566,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -48,10 +48,10 @@
     {
       "ticker": "TSLA",
       "shares": 1,
-      "price": 392.16,
-      "unrealized": 220.73,
-      "afterTax": 187.62,
-      "holdingDays": 1325,
+      "price": 394.02,
+      "unrealized": 222.59,
+      "afterTax": 189.2,
+      "holdingDays": 1326,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -59,10 +59,10 @@
     {
       "ticker": "GOOGL",
       "shares": 1,
-      "price": 289.92,
-      "unrealized": 182.9,
-      "afterTax": 155.47,
-      "holdingDays": 1325,
+      "price": 289.42,
+      "unrealized": 182.4,
+      "afterTax": 155.04,
+      "holdingDays": 1326,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -71,57 +71,57 @@
   "safeCandidates": [
     {
       "ticker": "DUK",
-      "price": 125.64,
-      "volatility": 0.1653,
+      "price": 126.88,
+      "volatility": 0.1655,
       "aboveSMA200": true
     },
     {
       "ticker": "WEC",
-      "price": 114.95,
-      "volatility": 0.1695,
+      "price": 115.85,
+      "volatility": 0.1696,
       "aboveSMA200": true
     },
     {
       "ticker": "SO",
-      "price": 92.14,
-      "volatility": 0.1762,
-      "aboveSMA200": false
+      "price": 92.81,
+      "volatility": 0.1761,
+      "aboveSMA200": true
     },
     {
       "ticker": "ED",
-      "price": 114.75,
-      "volatility": 0.1766,
+      "price": 115.81,
+      "volatility": 0.1767,
       "aboveSMA200": true
     },
     {
       "ticker": "PEG",
-      "price": 73.77,
-      "volatility": 0.189,
-      "aboveSMA200": false
-    },
-    {
-      "ticker": "AEP",
-      "price": 124.05,
+      "price": 74.28,
       "volatility": 0.1891,
       "aboveSMA200": false
     },
     {
-      "ticker": "LIN",
-      "price": 500.5,
-      "volatility": 0.1896,
+      "ticker": "AEP",
+      "price": 124.81,
+      "volatility": 0.1892,
       "aboveSMA200": false
     },
     {
+      "ticker": "LIN",
+      "price": 502.56,
+      "volatility": 0.1896,
+      "aboveSMA200": true
+    },
+    {
       "ticker": "KO",
-      "price": 92.78,
-      "volatility": 0.1914,
+      "price": 93.28,
+      "volatility": 0.1915,
       "aboveSMA200": true
     },
     {
       "ticker": "XEL",
-      "price": 78.22,
-      "volatility": 0.1929,
-      "aboveSMA200": false
+      "price": 78.93,
+      "volatility": 0.1931,
+      "aboveSMA200": true
     }
   ],
   "note": "Ranked by lowest realized volatility among a fixed large-cap universe. 'Above 200d avg' shows current trend but no longer excludes candidates. Not a recommendation to buy; purchase decisions are yours alone."
