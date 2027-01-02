@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:47:56.460703Z",
+  "generatedAt": "2027-01-02T01:48:32.086466Z",
   "signals": [
     {
       "ticker": "AMZN",
@@ -7,7 +7,7 @@
       "price": 270.02,
       "unrealized": 40.02,
       "afterTax": 34.02,
-      "holdingDays": 693,
+      "holdingDays": 694,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -18,7 +18,7 @@
       "price": 33.41,
       "unrealized": -61.82,
       "afterTax": -61.82,
-      "holdingDays": 351,
+      "holdingDays": 352,
       "isLT": false,
       "signal": "HOLD",
       "detail": "No gain currently."
@@ -29,7 +29,7 @@
       "price": 33.41,
       "unrealized": -17.58,
       "afterTax": -17.58,
-      "holdingDays": 1334,
+      "holdingDays": 1335,
       "isLT": true,
       "signal": "HOLD",
       "detail": "No gain currently."
@@ -40,7 +40,7 @@
       "price": 389.99,
       "unrealized": 24.96,
       "afterTax": 21.22,
-      "holdingDays": 574,
+      "holdingDays": 575,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -51,7 +51,7 @@
       "price": 389.99,
       "unrealized": 218.56,
       "afterTax": 185.78,
-      "holdingDays": 1334,
+      "holdingDays": 1335,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -62,7 +62,7 @@
       "price": 281.25,
       "unrealized": 174.23,
       "afterTax": 148.1,
-      "holdingDays": 1334,
+      "holdingDays": 1335,
       "isLT": true,
       "signal": "HOLD",
       "detail": "Profit below $200 threshold."
@@ -71,56 +71,56 @@
   "safeCandidates": [
     {
       "ticker": "DUK",
-      "price": 127.99,
-      "volatility": 0.1661,
+      "price": 127.08,
+      "volatility": 0.1659,
       "aboveSMA200": true
     },
     {
       "ticker": "WEC",
-      "price": 116.59,
-      "volatility": 0.1698,
+      "price": 116.0,
+      "volatility": 0.1696,
       "aboveSMA200": true
     },
     {
       "ticker": "SO",
-      "price": 93.27,
-      "volatility": 0.1767,
+      "price": 92.63,
+      "volatility": 0.1765,
       "aboveSMA200": true
     },
     {
       "ticker": "ED",
-      "price": 116.61,
-      "volatility": 0.1774,
+      "price": 115.8,
+      "volatility": 0.1772,
       "aboveSMA200": true
     },
     {
       "ticker": "PEG",
-      "price": 74.22,
-      "volatility": 0.1897,
+      "price": 73.6,
+      "volatility": 0.1895,
       "aboveSMA200": false
     },
     {
       "ticker": "AEP",
-      "price": 124.86,
-      "volatility": 0.1898,
+      "price": 123.77,
+      "volatility": 0.1897,
       "aboveSMA200": false
     },
     {
       "ticker": "LIN",
-      "price": 506.27,
-      "volatility": 0.19,
-      "aboveSMA200": true
+      "price": 499.12,
+      "volatility": 0.1902,
+      "aboveSMA200": false
     },
     {
       "ticker": "KO",
-      "price": 94.11,
-      "volatility": 0.1913,
+      "price": 93.24,
+      "volatility": 0.1912,
       "aboveSMA200": true
     },
     {
       "ticker": "XEL",
-      "price": 78.84,
-      "volatility": 0.1935,
+      "price": 78.56,
+      "volatility": 0.1931,
       "aboveSMA200": true
     }
   ],
